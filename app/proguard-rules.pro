@@ -37,3 +37,7 @@
 -keep class com.wang.avi.indicators.** { *; }
 
 -keep class com.scwang.refreshlayout.activity.practice.BannerPracticeActivity$Movie {*;}
+
+# Fix crash: java.lang.ClassNotFoundException: com.newcw.supervisesdk.utils.ContextProviderImpl
+-keep class com.newcw.supervisesdk.utils.ContextProviderImpl { *; }
+-keep class com.newcw.** { *; }
